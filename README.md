@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Anaconda 2026 logo" width="96"></p>
 <h1 align="center">Anaconda 2026</h1>
 <p align="center">Python and data science distribution for Windows with conda, Anaconda Navigator and 600+ preinstalled packages</p>
+<p align="center"><b>Anaconda 2026 2026.07-1 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-2026.07-1-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_anaconda-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -19,33 +22,34 @@ The installer runs per user by default, which means no administrator rights are 
 
 ## Screenshots
 
-![Anaconda Navigator home page with application tiles and the environments sidebar](screenshots/anaconda_2026_navigator_home.png)
+![Anaconda Navigator home page with application tiles and the environments sidebar](screenshots/anaconda-2026-1.png)
 
-![Anaconda Navigator Log Viewer showing navigator.log entries](screenshots/anaconda_2026_navigator_log_viewer.png)
+![Anaconda Navigator Log Viewer showing navigator.log entries](screenshots/anaconda-2026-2.png)
 
 <p align="center">
   <a href="https://software-expert.cc/download_anaconda-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Python and conda:** A complete Python toolchain plus conda for creating, exporting and switching environments, each with its own interpreter and libraries.
-
 - **600+ preinstalled packages:** NumPy, pandas, SciPy, matplotlib, scikit-learn, JupyterLab and the rest of the common data science stack are there after install, without a pip session.
-
 - **Anaconda Navigator:** A desktop GUI for managing environments and packages and launching applications such as JupyterLab, Spyder, VS Code, PyCharm and RStudio.
-
 - **JupyterLab and notebooks:** JupyterLab and the classic notebook launch from Navigator or the Start menu, ready for interactive analysis and plotting.
-
 - **Spyder IDE:** Spyder ships with the distribution and offers a scientific Python editor with variable explorer, debugger and IPython console.
-
 - **Anaconda Prompt:** A preconfigured terminal with conda and pip on PATH, which avoids the usual Windows PATH mix-ups with other Python installs.
-
 - **Channels and conda-forge:** Install from Anaconda's default channels or conda-forge, pin versions, and share reproducible setups through environment.yml files.
-
 - **Clean uninstaller:** Anaconda3 includes its own uninstaller and the installer can be run per user or system-wide for lab and classroom machines.
 
-## How it works
+## What's new in 2026.07-1
+
+- **Python and conda**
+- **600+ preinstalled packages**
+- **Anaconda Navigator**
+- **JupyterLab and notebooks**
+
+## How to install
 
 1. Press the download button on this page and save the Anaconda3 2026.07-1 Windows x64 installer from the landing page.
 2. Run the installer and accept the licence. Keep the default per-user install unless you need the system-wide option.
@@ -123,6 +127,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_anaconda-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
