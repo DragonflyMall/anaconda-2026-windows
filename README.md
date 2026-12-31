@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_anaconda-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_anaconda-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Anaconda 2026 is the 2026.07-1 release of Anaconda Distribution for Windows, shipped as Anaconda3-2026.07-1-Windows-x86_64.exe. The installer puts Python, conda, Anaconda Navigator and 600+ packages on the machine in one pass, including NumPy, pandas, SciPy, scikit-learn, matplotlib and JupyterLab, so the data science stack runs the moment setup finishes.
@@ -27,7 +27,7 @@ The installer runs per user by default, which means no administrator rights are 
 ![Anaconda Navigator Log Viewer showing navigator.log entries](screenshots/anaconda-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_anaconda-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_anaconda-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -125,7 +125,7 @@ Use the download button on this page. It opens the Anaconda 2026 guide for Windo
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_anaconda-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_anaconda-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
